@@ -1,0 +1,64 @@
+{
+  "id": "/PR-SLST-GEOGRAPHY/",
+  "name": "WBSLST Geography (IX-X & XI-XII) Pro",
+  "short_name": "WBSLST Geo",
+  "description": "WBSLST Geography (IX-X & XI-XII) Pro Full-Stack Study App with West Bengal Class IX-X (WBBSE) and Class XI-XII (WBCHSE) Textbooks in Smart Study Room, 10-Unit E-Book, MCQs, Mock Tests and Offline Tools.",
+  "start_url": "/PR-SLST-GEOGRAPHY/index.html",
+  "scope": "/PR-SLST-GEOGRAPHY/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#06281E",
+  "theme_color": "#047857",
+  "dir": "ltr",
+  "lang": "bn",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/PR-SLST-GEOGRAPHY/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/PR-SLST-GEOGRAPHY/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/PR-SLST-GEOGRAPHY/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/PR-SLST-GEOGRAPHY/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/PR-SLST-GEOGRAPHY/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "WBSLST Geography Pro Dashboard"
+    },
+    {
+      "src": "/PR-SLST-GEOGRAPHY/screenshot-mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "WBSLST Geography Pro Mobile"
+    }
+  ]
+}
