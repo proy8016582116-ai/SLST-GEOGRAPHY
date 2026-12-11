@@ -1,8 +1,8 @@
 {
   "id": "/PR-SLST-GEOGRAPHY/",
-  "name": "WBSLST Geography (IX-X & XI-XII) Pro",
+  "name": "পূজা রায় বিশ্বাস — WBSLST Geography (IX-X & XI-XII) Pro",
   "short_name": "WBSLST Geo",
-  "description": "WBSLST Geography (IX-X & XI-XII) Pro Full-Stack Study App with West Bengal Class IX-X (WBBSE) and Class XI-XII (WBCHSE) Textbooks in Smart Study Room, 10-Unit E-Book, MCQs, Mock Tests and Offline Tools.",
+  "description": "WBSLST Geography (IX-X & XI-XII) Pro by Puja Roy Biswas featuring 2,569 Verified Bengali MCQs (1,946 Main Bank + 500 3rd SLST Special + 80 PYQ + 27 WB Textbook + 16 A&R), 27-Chapter WB Class IX-XII Textbooks, 10-Unit SVG E-Book & Offline Sync.",
   "start_url": "/PR-SLST-GEOGRAPHY/index.html",
   "scope": "/PR-SLST-GEOGRAPHY/",
   "display": "standalone",

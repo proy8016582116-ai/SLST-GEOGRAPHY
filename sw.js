@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wbslst-geo-pro-v11';
+const CACHE_NAME = 'wbslst-geo-pro-v18';
 const ASSETS = ['/PR-SLST-GEOGRAPHY/', '/PR-SLST-GEOGRAPHY/index.html', '/PR-SLST-GEOGRAPHY/app.js?v=11', '/PR-SLST-GEOGRAPHY/manifest.json', '/PR-SLST-GEOGRAPHY/icon-192.png', '/PR-SLST-GEOGRAPHY/icon-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())));
 self.addEventListener('message', (e) => { if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting(); });
